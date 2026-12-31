@@ -16,3 +16,11 @@
 - Launch kit: launch-kits/marketing-humanizer.md. No awesome-list PR this week yet.
 - No issues or PRs open on any repo.
 - Next: Thursday 31/12 repo #3 SEO + GEO/AEO audit suite (study AgriciDaniel/claude-seo, zubair-trabzada/geo-seo-claude); add "More from Sandrine" in marketing-humanizer then. Saturday: first awesome-list PR(s).
+
+## 2026-12-31 (Thursday, new repo run)
+- Shipped repo #3: SandrineZambou/seo-geo-skills (10 skills: seo-geo-audit, technical-seo-audit, on-page-seo, schema-markup, ai-crawler-access, citability-rewrite, entity-presence, ai-visibility-check, keyword-intent-map, seo-migration-guard; page_check.py + ai_crawlers.py; evals; plugin; zips; sample report). Validation workflow green on last commit (8214af7), `npx skills add ... --list` lists 10 skills, README renders, 20 topics, website klaym.ai, pinned (3 pins).
+- Research: AgriciDaniel/claude-seo (~37k), zubair-trabzada/geo-seo-claude (~12.6k), Ryze-AI-Adgent repos. Our angle: SEO+GEO in one scorecard, zero invented metrics, client-ready report, honest AI visibility panel.
+- Publishing: Claude app access still needs sudo. New faster method: upload validate.yml + a one-off unpack.yml via /upload/main/.github/workflows, then upload bundle.tgz at root; the unpack workflow (GITHUB_TOKEN) extracts and commits as Sandrine; then delete unpack.yml in the web UI (that push triggers validation). 5 commits instead of ~50. Note: on the upload page ctrl+a in the summary typed a stray "a" in 3 commit messages; use triple_click instead.
+- Profile README, ai-marketing-skills and marketing-humanizer "More from Sandrine" tables updated.
+- Launch kit: launch-kits/seo-geo-skills.md. No awesome-list PR yet this week. No issues or PRs on any repo.
+- Next: Saturday 2/1 growth run + first awesome-list PR(s). Tuesday 5/1: repo #4 AI marketing team (study Jakeschincariol/founder-skill, aaron-he-zhu/aaron-marketing-skills).
