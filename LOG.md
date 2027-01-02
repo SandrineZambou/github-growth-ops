@@ -24,3 +24,11 @@
 - Profile README, ai-marketing-skills and marketing-humanizer "More from Sandrine" tables updated.
 - Launch kit: launch-kits/seo-geo-skills.md. No awesome-list PR yet this week. No issues or PRs on any repo.
 - Next: Saturday 2/1 growth run + first awesome-list PR(s). Tuesday 5/1: repo #4 AI marketing team (study Jakeschincariol/founder-skill, aaron-he-zhu/aaron-marketing-skills).
+
+## 2027-01-02 (Saturday, growth run)
+- Browser 733781a1 logged in as SandrineZambou. Metrics recorded (3 stars total, 0 forks, 0 followers). Traffic read via /graphs/traffic-data (mostly own visits; launch kits not yet posted).
+- No open issues or PRs on any repo.
+- Session gh access limited to ai-marketing-skills, SandrineZambou, github-growth-ops (marketing-humanizer and seo-geo-skills not attached to the scheduled task); read them via browser instead.
+- Awesome-list PRs: not opened this run (deferred). Priority next Saturday: 1 PR to an awesome-claude-skills list for ai-marketing-skills, following its CONTRIBUTING.
+- Main growth blocker: launch kits not posted yet -> no external traffic.
+- Next: Tue 5/1 repo #4 AI marketing team.
